@@ -85,7 +85,7 @@ Deferred to future release. Tracked but not in current roadmap.
 
 | Feature | Reason |
 |---------|--------|
-| Bidirectional Obsidian → GSD sync | Architectural anti-pattern; GSD writes, Obsidian reads. Bidirectional sync introduces race conditions and state conflicts |
+| Bidirectional Obsidian to GSD sync | Architectural anti-pattern; GSD writes, Obsidian reads. Bidirectional sync introduces race conditions and state conflicts |
 | Custom Obsidian plugin for v1 | Premature optimization; hybrid approach (Shell Commands + Kanban) validates integration needs first |
 | Mobile shell command execution | Obsidian mobile lacks Node.js; Shell Commands plugin is desktop-only |
 | VS Code + Foam support | Obsidian-first; evaluate alternatives after v1 proves the concept |
@@ -109,23 +109,23 @@ Deferred to future release. Tracked but not in current roadmap.
 | DASH-02 | Phase 2 | Pending |
 | DASH-03 | Phase 2 | Pending |
 | DASH-04 | Phase 2 | Pending |
-| DASH-05 | Phase 2 | Pending |
-| WORK-01 | Phase 3 | Pending |
-| WORK-02 | Phase 3 | Pending |
-| WORK-03 | Phase 3 | Pending |
-| WORK-04 | Phase 4 | Pending |
-| WORK-05 | Phase 4 | Pending |
-| WORK-06 | Phase 2 | Pending |
-| AUTO-01 | Phase 4 | Pending |
+| DASH-05 | Phase 4 | Pending |
+| WORK-01 | Phase 2 | Pending |
+| WORK-02 | Phase 2 | Pending |
+| WORK-03 | Phase 2 | Pending |
+| WORK-04 | Phase 3 | Pending |
+| WORK-05 | Phase 3 | Pending |
+| WORK-06 | Phase 4 | Pending |
+| AUTO-01 | Phase 3 | Pending |
 | AUTO-02 | Phase 1 | Pending |
-| AUTO-03 | Phase 5 | Pending |
-| INST-01 | Phase 5 | Pending |
-| INST-02 | Phase 5 | Pending |
-| INST-03 | Phase 5 | Pending |
+| AUTO-03 | Phase 4 | Pending |
+| INST-01 | Phase 4 | Pending |
+| INST-02 | Phase 4 | Pending |
+| INST-03 | Phase 4 | Pending |
 | TMPL-01 | Phase 1 | Pending |
-| TMPL-02 | Phase 2 | Pending |
+| TMPL-02 | Phase 1 | Pending |
 | TMPL-03 | Phase 2 | Pending |
-| TMPL-04 | Phase 4 | Pending |
+| TMPL-04 | Phase 3 | Pending |
 
 **Coverage:**
 - v1 requirements: 28 total
@@ -134,4 +134,4 @@ Deferred to future release. Tracked but not in current roadmap.
 
 ---
 *Requirements defined: 2026-01-28*
-*Last updated: 2026-01-28 after initial definition*
+*Last updated: 2026-01-28 after roadmap compaction (6 phases to 4)*
